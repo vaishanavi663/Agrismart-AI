@@ -38,7 +38,6 @@
 - [ML Pipeline](#-ml-pipeline)
 - [Model Performance](#-model-performance)
 - [Tech Stack](#-tech-stack)
-- [Screenshots](#-screenshots)
 - [How It Works](#-how-it-works)
 - [File Descriptions](#-file-descriptions)
 - [FAQ](#-faq)
@@ -128,9 +127,11 @@ cd agrismart-ai
 
 # 2. Install dependencies
 pip install -r requirements.txt
+or you can use
+python -m pip install -requirements
 
 # 3. Run the Streamlit app
-streamlit run agrismart_app.py
+ python -m streamlit run agrismart_app.py
 ```
 
 The app will open at **http://localhost:8501** 🚀
